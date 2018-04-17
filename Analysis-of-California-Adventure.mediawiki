@@ -8,3 +8,6 @@ On the Guardians recording, the pressure sensor seems to have a nice smooth nano
 
 === Pressure jumps ===
 The pressure sensor in general is very accurate, but especially on Guardians, it seemed to have a lot of discrete jumps. In between samples (spaced 38ms apart) the pressure altitude would change by 100m. The pressure error would then decay back to what seemed like the correct value. I wonder if this had anything to do with how I was sitting on the phone, or how it was riding in my pocket?
+
+== Individual Ride Analysis ==
+[[Guardians of the Galaxy]]
