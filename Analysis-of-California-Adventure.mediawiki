@@ -1,0 +1,10 @@
+I collected data using this software and the Google Pixel 2 hardware. Data was collected on various rides at the Disneyland Resort in California. Some of the more interesting data was collected on Space Mountain and Mission Breakout.
+
+== Problems ==
+=== Time discrepancy ===
+To begin with, there is a weird discrepancy between the timestamps collected. The code is a SensorEventListener and responds to OnSensorChanged events. The listener is passed a SensorEvent object, which has the time of the event in nanoseconds since some arbitrary epoch, and the sensor values calibrated into physical units. Inside the listener method, the code grabs an absolute timestamp by creating a new Date() object. It then prints out the nanosecond timestamp, the equivalent absolute timestamp, the sensor channel, and the sensor values.
+
+On the Guardians recording, the pressure sensor seems to have a nice smooth nanosecond timestamping. However, the Date() timestamping will skip, sometimes by as much as 30s. The sensor values on either side of the skip suggest that the nanosecond timestamping is correct, and that there isn't a 30s gap in the data. Maybe there is a problem with checking the Date() timestamp too many times per second?
+
+=== Pressure jumps ===
+The pressure sensor in general is very accurate, but especially on Guardians, it seemed to have a lot of discrete jumps. In between samples (spaced 38ms apart) the pressure altitude would change by 100m. The pressure error would then decay back to what seemed like the correct value. I wonder if this had anything to do with how I was sitting on the phone, or how it was riding in my pocket?
