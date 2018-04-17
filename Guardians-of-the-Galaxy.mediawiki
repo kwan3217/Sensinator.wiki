@@ -7,3 +7,5 @@ The Sensinator seems to have recorded the ride completely, with no long pauses. 
 The reference time was used as the reference gravity vector. Since the ride pulled negative g's, we have to be careful about analysis. Also, we have to be careful about the orientation of the sensor, which was not controlled (I just threw it in my back pocket and sat on it). In order to do this, we take the dot product between the (normalized) vector at the reference time and the vector at any other time, to get the component of acceleration in that direction. When we do this, we get this:
 
 [[https://github.com/kwan3217/Sensinator/blob/master/GuardiansDot.png]]
+
+The ride reaches a maximum positive G force of about 16 or 17 m/s^2. When we remember that just sitting there would feel like a positive G force of 9.8m/s^2, we see that the ride is accelerating upward at 7 or 8 m/s^2 against gravity. Conversely, it reaches a maximum negative G force of about -1m/s^2, which means that it is actually accelerating downward at about 11m/s^2.
